@@ -1,0 +1,22 @@
+2026-01-19 15:42:14,325 - market_orders - INFO - Preparing to place MARKET BUY order for 0.001 BTC/USDT.
+2026-01-19 15:42:14,325 - market_orders - INFO - DRY RUN: Order would have been placed successfully.
+2026-01-19 15:42:22,462 - limit_orders - INFO - Preparing to place LIMIT BUY order for 0.001 BTC/USDT at 50000.0.
+2026-01-19 15:42:22,462 - limit_orders - INFO - DRY RUN: Order would have been placed successfully.
+2026-01-19 15:42:24,160 - oco_orders - INFO - Preparing to place OCO for BTC/USDT BUY 0.001. Limit: 50000.0, Stop: 49000.0
+2026-01-19 15:42:24,160 - oco_orders - INFO - DRY RUN: OCO orders would have been placed successfully.
+2026-01-19 15:42:25,625 - twap_strategy - INFO - Starting TWAP: BUY 0.01 BTC/USDT over 1 minutes (2 intervals).
+2026-01-19 15:42:25,625 - twap_strategy - INFO - Chunk size: 0.005, Delay: 30.00s
+2026-01-19 15:42:25,625 - twap_strategy - INFO - DRY RUN: TWAP strategy simulated. Loop would run placing orders.
+2026-01-19 15:50:35,286 - market_orders - INFO - Preparing to place MARKET BUY order for 0.001 BTC/USDT.
+2026-01-19 15:50:35,286 - market_orders - INFO - DRY RUN: Order would have been placed successfully.
+2026-01-19 15:50:44,970 - limit_orders - INFO - Preparing to place LIMIT BUY order for 0.001 BTC/USDT at 50000.0.
+2026-01-19 15:50:44,970 - limit_orders - INFO - DRY RUN: Order would have been placed successfully.
+2026-01-19 16:20:38,672 - market_orders - INFO - Placing market buy order for 0.001 BTC/USDT.
+2026-01-19 16:20:38,672 - market_orders - INFO - Dry run successful.
+2026-01-19 16:20:39,825 - limit_orders - INFO - Placing limit buy order for 0.001 BTC/USDT at 50000.0.
+2026-01-19 16:20:39,825 - limit_orders - INFO - Dry run successful.
+2026-01-19 16:20:40,766 - oco_orders - INFO - Placing OCO for BTC/USDT buy 0.001. Limit: 50000.0, Stop: 49000.0
+2026-01-19 16:20:40,767 - oco_orders - INFO - Dry run successful.
+2026-01-19 16:20:41,616 - twap_strategy - INFO - Starting TWAP: buy 0.01 BTC/USDT over 1 min via 2 trades.
+2026-01-19 16:20:41,616 - twap_strategy - INFO - Chunk size: 0.005, Delay: 30.00s
+2026-01-19 16:20:41,616 - twap_strategy - INFO - Dry run successful.
